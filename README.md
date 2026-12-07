@@ -122,6 +122,27 @@ Requires Python 3 installed on your system.
 5. Test with multiple test cases.
 6. Commit the solution to GitHub.
 
+
+## 💡 Problem-Solving Guidelines
+
+- Read the problem carefully before writing code.
+- Identify input constraints and edge cases.
+- Start with a brute-force solution.
+- Explore more efficient algorithmic approaches.
+- Compare time and space complexities.
+- Test solutions with different inputs.
+- Revise previously solved problems regularly.
+
+## 🎯 Interview Preparation
+
+This repository helps develop skills in:
+
+- Logical thinking
+- Algorithm optimization
+- Pattern recognition
+- Technical problem-solving
+- Coding interview preparation
+
 ## 👨‍💻 Author
 
 **Rohit Roy**
