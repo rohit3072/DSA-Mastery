@@ -88,6 +88,24 @@ and preparing for technical interviews.
 
 Last updated: December 7, 2026
 
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/rohit3072/DSA-Mastery.git
+cd DSA-Mastery
+```
+
+Run a Python solution:
+
+```bash
+python Arrays/001_two_sum.py
+```
+
+Requires Python 3 installed on your system.
+
+
 ## 🛠️ Technologies
 
 - Python
